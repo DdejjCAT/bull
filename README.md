@@ -1,3 +1,19 @@
-# opensource cheat for cs2
-install requirements and run "python bull.py"
-fork and modificate!
+
+# BULL
+Best Undetect Legit Loader\
+External, НЕ ПОДДЕРЖИВАЕТ ПРОЦЕССОРЫ ОТ AMD!!!\
+free opensource cheat for cs2 yoyoyo :p\
+Я плох в английском, простите\
+Это чит на Counter-Strike 2 написанный на Python не без помощи ИИ\
+ESP со статистикой фейсита и прочего, AIM (ниже 3 детект), радар, кастомные пластинки.
+
+Этот чит никогда не создавался как полноценный HvH super puper neverwin и так далее, это фановый undetect чит для праймов с которым словить VAC ипатруль сложнее чем обычно\
+А ещё он закрывается на обычный Ctrl + C, обычные чекеры на читы его не заметят, я думаю\
+Форкайте, модифицируйте, делайте с ним что захотите, я буду рад если вы укажете @error_kill в кредиты :)
+
+Те кто помогали:\
+avok4do (тестер)\
+hoodrich (тестер, выявили проблему с AMD)\
+обновлений не обещаю, ждите раз в когда-то\
+спасибо\
+Подписывайтесь на @error_kill_bio в Telegram\
